@@ -67,6 +67,7 @@ This will ensure you are spending your time on the most impactful things first!
 - [DigitalOcean](https://www.digitalocean.com/blog/tag/engineering)
 - [CloudFlare](https://blog.cloudflare.com/)
 - [HelloInterview](https://www.hellointerview.com/learn/system-design)
+- [Codemia](https://codemia.io/system-design)
 
 **List of newsletters**
 
