@@ -525,6 +525,7 @@ This will ensure you are spending your time on the most impactful things first!
 - [Will AI replace mid-level engineers in 2025?](https://newsletter.eng-leadership.com/p/will-ai-replace-mid-level-engineers)
 - [You have an AI product, how to get users?](https://newsletter.eng-leadership.com/p/you-have-an-ai-product-how-to-get)
 - [Enforcing the use of AI in engineering teams — good or bad thing?](https://newsletter.eng-leadership.com/p/enforcing-the-use-of-ai-in-engineering)
+- [Lynx Tech Blog](https://blog.lynxflow.co/en/) - Bilingual AI engineering blog covering LLM releases, production fine-tuning trade-offs, and 140 original deep-research benchmarks (RSS: `https://blog.lynxflow.co/en/index.xml`).
 
 ## Get better at Coaching & Mentoring
 
