@@ -291,6 +291,7 @@ This will ensure you are spending your time on the most impactful things first!
 - [Maximiliano Contieri - Software Design](https://maximilianocontieri.com/newsletter) by Maximiliano Contieri
 - [Path to Staff](https://pathtostaff.substack.com/) by Sidwyn Koh
 - [Marko Denic Tech](https://markodenic.tech) by Marko Denic
+- [Working Theory](https://newsletter.depot.dev/) by the engineers at Depot
 
 **People to follow on LinkedIn**
 
